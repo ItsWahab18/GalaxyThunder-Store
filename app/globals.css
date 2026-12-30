@@ -1,0 +1,11 @@
+@import "tailwindcss";
+/* Replace with your logo colours */
+@theme { --color-bg:#171331; --color-surface:#251f49; --color-brand:#a98bff; --color-accent:#ffc65c; }
+body { background:var(--color-bg); color:#f4f1ff; font-family:Manrope,system-ui,sans-serif; }
+h1,h2,h3 { font-family:"Chakra Petch",system-ui,sans-serif; }
+@layer components {
+  .btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 1rem; background:var(--color-accent); color:#171331; font-weight:700; cursor:pointer; }
+  .ghost { background:transparent; color:inherit; box-shadow:inset 0 0 0 2px var(--color-brand); }
+  .field { display:block; width:100%; min-height:44px; padding:0 .75rem; background:var(--color-bg); border:2px solid var(--color-brand); }
+}
+:focus-visible { outline:3px solid #fff; outline-offset:2px; }

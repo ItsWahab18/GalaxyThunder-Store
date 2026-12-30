@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function NotFound(){return <main className="p-10"><h1 className="text-4xl">Page not found</h1><Link className="btn mt-4" href="/">Back to store</Link></main>}
